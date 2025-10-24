@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== META / SEO ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akintoye Sodeinde | Senior Software Engineer</title>
+  <meta name="description" content="Portfolio of Akintoye Sodeinde — Senior Software Engineer building scalable full-stack applications." />
+  <meta name="keywords" content="Software Engineer,  Portfolio" />
+  <meta name="author" content="Akintoye Sodeinde" />
+  <meta property="og:title" content="Akintoye Sodeinde — Senior Software Engineer" />
+  <meta property="og:description" content="Explore my live projects and case studies." />
+  <meta property="og:image" content="img/avatar.jpg" />
+  <meta property="og:url" content="https://yourdomain.netlify.app" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Akintoye  Portfolio</h1>
+      <!-- <h1 class="logo">Akintoye<span>Portfolio</span></h1> -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- <a href="resume.pdf" download class="btn">Download Resume</a> -->
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero reveal">
+    <div class="container">
+      <div class="hero-text">
+        <h2>Hello, I'm <span>Akintoye Sodeinde</span></h2>
+        <h3>Senior Software Engineer</h3>
+          <p>I design and deliver reliable web applications — focusing on clean architecture and performance.</p>
+        <a href="#projects" class="btn">View Projects</a>
+      </div>
+      <br></br>
+      <div class="hero-img">
+        <img src="img/PASSPORT PHOTOGRAPH.jpg" alt="Your photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about container reveal">
+    <h2>About Me</h2>
+    <p>Seasoned software engineer with expertise in full-stack development, cloud deployment, and team mentorship.</p>
+    <div class="skills">
+       <div class="skill">C#</div>
+      <div class="skill">ASP.NET Core</div>
+       <div class="skill">JAVA</div>
+        <div class="skill">SPRING BOOT</div>
+        <div class="skill">PYTHON</div>
+         <div class="skill">NODE.js</div>
+      <div class="skill">REACT</div>
+       <div class="skill">JAVASCRIPT</div>
+        <div class="skill">TYPESCRIPT</div>
+         <div class="skill">ANGULAR</div>
+          <div class="skill">NEST.js</div>
+           <div class="skill">ORACLE</div>
+            <div class="skill">POSTGRESQL</div>
+             <div class="skill">MYSQL</div>
+              <div class="skill">MONGODB</div>
+      <div class="skill">SQL Server</div>
+      <div class="skill">Microservices</div>
+       <div class="skill">AZURE</div>
+        <div class="skill">AWS</div>
+         <div class="skill">GOOGLE CLOUD</div>
+      <div class="skill"></div>
+       
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects container reveal">
+    <h2>Featured Projects</h2>
+    <div id="projects-grid" class="grid"></div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact container reveal">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:akintoyesodeinde777@example.com">akintoyesodeinde777@example.com</a></p>
+    <p>GitHub: <a id="gh-profile" href="https://github.com/akintoyesodeinde" target="_blank">github.com/akintoyesodeinde</a></p>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Akintoye Sodeinde. Built with ❤️</p>
+  </footer>
+
+  <!-- ===== CASE STUDY MODAL ===== -->
+  <div id="caseModal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-btn" aria-label="Close modal">&times;</button>
+      <h3 id="modal-title"></h3>
+      <img id="modal-img" src="" alt="">
+      <p id="modal-desc"></p>
+      <div class="modal-links">
+        <a id="modal-live" href="#" target="_blank" class="btn">View Live Project</a>
+        <a id="modal-repo" href="#" target="_blank" class="btn-outline">View GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
